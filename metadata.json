@@ -1,0 +1,6 @@
+{
+  "name": "TeaStock AI",
+  "description": "Aplikasi pencatatan panen kebun teh, inspeksi foto daun berbantuan AI, manajemen stok gudang pabrik, dan pemesanan mitra UMKM secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
